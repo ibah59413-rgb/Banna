@@ -1,0 +1,6 @@
+{
+  "name": "Civic Almanac",
+  "description": "Discover local history and culture events, museum exhibitions, heritage walking tours, and archival lectures near you.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
