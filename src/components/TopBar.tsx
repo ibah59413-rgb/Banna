@@ -1,3 +1,6 @@
+import { LayoutDashboard } from 'lucide-react';
+import { Link } from '../router';
+
 interface TopBarProps {
   savedCount: number;
   onOpenProgramme: () => void;
@@ -42,6 +45,13 @@ export function TopBar({ savedCount, onOpenProgramme }: TopBarProps) {
           >
             Archive Index
           </a>
+          <Link
+            to="/dashboard"
+            className="inline-flex items-center gap-1.5 hover:text-[#9A3412] hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0"
+          >
+            <LayoutDashboard className="w-4 h-4" aria-hidden="true" />
+            Operations
+          </Link>
         </nav>
 
         <div className="flex items-center shrink-0">
